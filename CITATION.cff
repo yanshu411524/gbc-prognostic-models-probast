@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Prognostic models for gallbladder cancer after curative-intent resection: a systematic review and meta-analysis of discrimination and methodological quality"
+type: dataset
+authors:
+  - family-names: Feng
+    given-names: Lei
+    orcid: "https://orcid.org/0009-0005-0259-5807"
+  - family-names: Chen
+    given-names: Liping
+  - family-names: Li
+    given-names: Bei
+  - family-names: You
+    given-names: Zhen
+  - family-names: Yu
+    given-names: Shiqi
+keywords:
+  - gallbladder cancer
+  - prognostic model
+  - prediction model
+  - PROBAST
+  - meta-analysis
+  - discrimination
+license: CC-BY-4.0
+url: "https://github.com/yanshu411524/gbc-prognostic-models-probast"
