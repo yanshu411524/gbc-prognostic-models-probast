@@ -97,6 +97,23 @@ results <- rbind(results, data.frame(
   stringsAsFactors = FALSE
 ))
 
+# GBC0488 sensitivity: the same-centre report whose accrual rate was several
+# times that of GBC0086; excluding it tests the influence of that one model.
+sens_0488 <- d[d$池 == "训练" & d$结局 == "OS" & d$编号 != "GBC0488", ]
+sens_0488_fit <- rma(yi, sei = sei, data = sens_0488, method = "REML", test = "knha")
+pi_0488 <- predict(sens_0488_fit)
+results <- rbind(results, data.frame(
+  池 = "训练 OS_排除GBC0488", k = nrow(sens_0488),
+  C = round(ilogit(as.numeric(sens_0488_fit$b)), 3),
+  CI下限 = round(ilogit(as.numeric(sens_0488_fit$ci.lb)), 3),
+  CI上限 = round(ilogit(as.numeric(sens_0488_fit$ci.ub)), 3),
+  预测区间下限 = round(ilogit(as.numeric(pi_0488$pi.lb)), 3),
+  预测区间上限 = round(ilogit(as.numeric(pi_0488$pi.ub)), 3),
+  I2 = round(sens_0488_fit$I2, 1),
+  tau2 = round(sens_0488_fit$tau2, 5),
+  stringsAsFactors = FALSE
+))
+
 write.csv(results, file.path(out_dir, "pooled_results.csv"),
           row.names = FALSE, fileEncoding = "UTF-8")
 

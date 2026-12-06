@@ -1,17 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this data or code, please cite it as below."
-title: "Prognostic models for gallbladder cancer after curative-intent resection: a systematic review and meta-analysis of discrimination and methodological quality"
+title: "Development versus external-validation discrimination of prognostic models for resected gallbladder cancer: a systematic review and meta-analysis of 70 models"
 type: dataset
 authors:
   - family-names: Feng
     given-names: Lei
     orcid: "https://orcid.org/0009-0005-0259-5807"
-  - family-names: Chen
-    given-names: Liping
   - family-names: Li
     given-names: Bei
+    orcid: "https://orcid.org/0009-0004-7114-2994"
+  - family-names: Chen
+    given-names: Liping
+    orcid: "https://orcid.org/0009-0001-0310-285X"
   - family-names: You
     given-names: Zhen
+    orcid: "https://orcid.org/0000-0002-9792-7747"
   - family-names: Yu
     given-names: Shiqi
 keywords:

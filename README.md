@@ -1,12 +1,15 @@
-# Prognostic models for gallbladder cancer after curative-intent resection
+# Development versus external-validation discrimination of prognostic models for resected gallbladder cancer
 
 Data and analysis code for the systematic review and meta-analysis of the
-discrimination (C-index / AUC) and methodological quality (PROBAST) of
-prognostic and predictive models for gallbladder cancer after curative-intent
-(R0/R1) resection.
+discrimination (C-index / AUC) and methodological quality (PROBAST / PROBAST-AI)
+of prognostic models for gallbladder cancer after curative-intent (R0/R1)
+resection.
 
 - PROSPERO: CRD420261587938
 - Design: PRISMA 2020, CHARMS, TRIPOD-SRMA, PROBAST (+ PROBAST-AI)
+- Included: 63 reports, 60 studies, 59 cohorts, 74 model rows, 70 unique models
+- Pooled training C-index for overall survival: 0.781 (95% CI 0.756-0.804; 16 models)
+- Pooled external-validation C-index: 0.729 (95% CI 0.695-0.760; 4 models, 286 patients)
 
 ## Contents
 
