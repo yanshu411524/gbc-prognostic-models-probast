@@ -9,14 +9,14 @@ authors:
   - family-names: Li
     given-names: Bei
     orcid: "https://orcid.org/0009-0004-7114-2994"
-  - family-names: Chen
-    given-names: Liping
-    orcid: "https://orcid.org/0009-0001-0310-285X"
+  - family-names: Yu
+    given-names: Shiqi
   - family-names: You
     given-names: Zhen
     orcid: "https://orcid.org/0000-0002-9792-7747"
-  - family-names: Yu
-    given-names: Shiqi
+  - family-names: Chen
+    given-names: Liping
+    orcid: "https://orcid.org/0009-0001-0310-285X"
 keywords:
   - gallbladder cancer
   - prognostic model
